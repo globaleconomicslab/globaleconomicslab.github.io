@@ -374,6 +374,16 @@ document.addEventListener('DOMContentLoaded', function () {
           { label: 'Personal website', url: 'https://melitz.scholars.harvard.edu/' }
         ]
       },
+      mian: {
+        name: 'Atif Mian',
+        role: 'John H. Laporte, Jr. Class of 1967 Professor of Economics, Princeton University',
+        photo: 'images/atif-mian.jpg',
+        email: 'atif@princeton.edu',
+        bio: '<p>Atif Mian is the John H. Laporte, Jr. Class of 1967 Professor of Economics at Princeton University and director of the <a href="https://jrc.princeton.edu/" target="_blank" rel="noopener">Julis-Rabinowitz Center for Public Policy and Finance</a> at the Princeton School of Public and International Affairs. He received his bachelor’s degree in Mathematics with Computer Science and his Ph.D. in Economics from MIT. In 2007, Mian co-founded the <a href="https://www.cerp.org.pk/" target="_blank" rel="noopener">Center for Economic Research in Pakistan (CERP)</a>, a nonprofit institute dedicated to promoting economic research, teaching, and innovation. Research at CERP is regularly published in leading economics journals, and the center currently employs more than 500 research and professional staff working on over 40 active projects.</p><p>Atif Mian’s research centers on macroeconomics, finance, and development. His research on the Great Recession, summarized in his Nobel Symposium talk, uncovered the aggregate-demand channels through which the buildup of household debt helped generate the global economic crisis. Mian’s research brought micro-empirical data and techniques into business-cycle macroeconomics, showing how weak risk sharing between borrowers and creditors can turn financial distress into broader economic instability. His book <a href="https://atif.scholar.princeton.edu/houseofdebt" target="_blank" rel="noopener">House of Debt</a>, co-authored with Amir Sufi, received wide global acclaim for its originality and policy implications; <a href="https://www.nytimes.com/2014/05/18/business/the-case-against-the-bernanke-obama-financial-rescue.html" target="_blank" rel="noopener">The New York Times</a> described it as “rewriting the story of the recession.” <a href="https://www.imf.org/external/pubs/ft/fandd/2014/09/25under45.htm" target="_blank" rel="noopener">IMF Finance &amp; Development</a> included Mian in its “Generation Next” of economists “shaping the way we think about the global economy,” and Nobel laureate Robert Solow described it as “a splendid book” that reminds us that the “financial system is useful only to the extent that it makes the everyday economy work better.”</p><p>Mian’s ongoing research studies the root causes of the economy’s long-run <a href="https://www.imf.org/en/publications/fandd/issues/2024/03/symposium-breaking-the-debt-supercycle-atif-mian" target="_blank" rel="noopener">dependence on debt</a> and the risks the debt supercycle poses for global stability. It develops a <a href="https://www.imf.org/en/publications/fandd/issues/2026/03/the-debt-inequality-cycle-atif-mian" target="_blank" rel="noopener">saving-glut theory</a> of debt, showing how structural imbalances and supply-side constraints create dependence on indebted demand and large fiscal deficits, distorting both monetary and fiscal policy. The work also shows how debt dependence pushes up asset valuations, deepens financial fragility, and threatens broader economic stability. Mian is a Guggenheim Fellow, a Fellow of the Econometric Society, a recipient of the R.K. Cho Prize in Economics, and an elected member of the American Academy of Arts and Sciences.</p>',
+        links: [
+          { label: 'Personal website', url: 'https://atif.scholar.princeton.edu/' }
+        ]
+      },
       neiman: {
         name: 'Brent Neiman',
         role: 'Edward Eagle Brown Professor of Economics, Chicago Booth',
@@ -435,6 +445,30 @@ document.addEventListener('DOMContentLoaded', function () {
         bio: '',
         links: [
           { label: 'Personal website', url: 'https://samueleross.com' }
+        ]
+      },
+      fariz: {
+        name: 'Fariz Marzuki',
+        role: 'Research Fellow',
+        photo: 'images/fariz-marzuki.jpg',
+        email: 'farizmarzuki@hks.harvard.edu',
+        bio: '<p>Fariz Marzuki is a Master in Public Administration in International Development (MPA/ID) candidate at Harvard Kennedy School. Previously, he conducted global research on Digital Public Infrastructure at the Cambridge Centre for Alternative Finance and advised the governments of Indonesia and India on financial sector development and energy policy at the Tony Blair Institute. He holds a B.S. in Economics from Universitas Indonesia.</p>'
+      },
+      rohan: {
+        name: 'Rohan Bansal',
+        role: 'Research Fellow',
+        photo: 'images/rohan-bansal.jpg',
+        email: 'rohan_bansal@hks.harvard.edu',
+        bio: '<p>Rohan Bansal is a central banker in India with more than seven years of experience in monetary policy and research. He previously worked in academia, at a research think tank, and in consulting. At the central bank, he has worked across the inflation, growth, and global economic analysis desks. He is currently pursuing a Master in Public Administration in International Development at Harvard Kennedy School as a John F. Kennedy Fellow. He is also a World Inequality Lab Fellow at the Paris School of Economics. His published research spans inflation, monetary policy, poverty, and inequality. He received the 2025 D. N. Ghosh Prize for Best Paper in Economic &amp; Political Weekly in the under-40 category. He holds a master’s degree in economics from the Delhi School of Economics (DSE), and his research was nominated for the Best Paper Award in Macroeconomics at the 2024 DSE Winter School conference.</p>'
+      },
+      furman: {
+        name: 'Jason Furman',
+        role: 'Aetna Professor of the Practice of Economic Policy, Harvard Kennedy School and Department of Economics',
+        photo: 'images/jason-furman.jpg',
+        email: 'jason_furman@harvard.edu',
+        bio: '<p>Jason Furman is the Aetna Professor of the Practice of Economic Policy, jointly at Harvard Kennedy School and Harvard’s Department of Economics. He serves as the Weil Director of the Mossavar-Rahmani Center for Business and Government at the Harvard Kennedy School. He is also a nonresident senior fellow at the Peterson Institute for International Economics. He co-teaches Ec10, “Principles of Economics,” the largest course at Harvard.</p><p>From 2013 to 2017, Furman served as the 28th Chairman of the Council of Economic Advisers, acting as President Obama’s chief economist and a member of the cabinet, capping eight years as a top economic adviser in the Obama White House. His research and writing span U.S. and international macroeconomics, fiscal policy, labor markets, and competition policy. He is a contributing Opinion writer at the New York Times and the editor of two books on economic policy. Furman holds a Ph.D. in economics from Harvard University.</p>',
+        links: [
+          { label: 'Personal website', url: 'https://jasonfurman.org/' }
         ]
       },
       marianne: {
@@ -541,11 +575,13 @@ document.addEventListener('DOMContentLoaded', function () {
         desc: 'The rise of digital currencies and the dollar’s role in the international monetary system.',
         image: 'images/stablecoins-accent.jpg',
         papers: [
+          { label: 'Payment Needs and the Size of the Federal Reserve’s Balance Sheet', sub: 'Reis, Brookings Papers on Economic Activity, forthcoming, 2026', links: [ { label: 'Read the paper', url: 'https://personal.lse.ac.uk/reisr/papers/26-sizefedbs.pdf' }, { label: 'Published version', url: 'https://cepr.org/publications/dp21417' }, { label: 'Video of presentation', url: 'https://www.youtube.com/live/HrTIj5h1N5I?si=M36cQpupKgDC1MI9&t=11007' } ] },
           { label: 'Stablecoins After GENIUS: Private Money, Public Debt, and the Global Dollar', sub: 'Liang & Neiman, Aspen Economic Strategy Group, August 18, 2026', url: 'https://www.economicstrategygroup.org/publication/stablecoins-after-genius-private-money-public-debt-and-the-global-dollar/' },
           { label: 'Pricing Risk Globally: Intermediary Constraints, the Dollar, and the Global Financial Cycle', sub: 'Akinci, Kalemli-Özcan & Queralto, NBER Working Paper 30026, July 2026', url: 'https://www.nber.org/papers/w30026' },
           { label: 'Financial Sanctions and the Global Payments Network', sub: 'Matvos & Neiman, June 2026', url: 'https://brentneiman.com/research/MN.pdf' },
           { label: 'Stablecoins and the Dollar: Historical Parallels and Future Risks', sub: 'Harris & Rogoff, AEA Papers and Proceedings, Vol. 116, May 2026, pp. 53-57', url: 'https://rogoff.scholars.harvard.edu/sites/g/files/omnuum5901/files/2026-01/AEA_Stablecoin%20010226.pdf' },
           { label: 'Patterns of Invoicing Currency in Global Trade in a Fragmenting World Economy', sub: 'Boz, Brüggen, Casas, Georgiadis, Gopinath & Mehl, April 2026', url: 'https://gitagopinath.github.io/files/Trade_invoicing_patterns_2_0.pdf' },
+          { label: 'The Anatomy of a Peg: Lessons from China’s Parallel Currencies', sub: 'Bahaj & Reis, CEPR Discussion Paper 18749, January 2026', links: [ { label: 'Read the paper', url: 'https://personal.lse.ac.uk/reisr/papers/99-anatomypeg.pdf' }, { label: 'Working paper version', url: 'https://ideas.repec.org/p/cfm/wpaper/2401.html' }, { label: 'Slides', url: 'http://personal.lse.ac.uk/reisr/papers/99-anatomypeg-slides.pdf' }, { label: 'Video of presentation', url: 'https://youtu.be/J4iS5hFRtWY?si=5xgFhlGonNg0o-oF&t=1669' } ] },
           { label: 'Our Dollar, Your Problem', sub: 'Rogoff, Yale University Press, May 2025 (paperback May 2026)', url: 'https://yalebooks.yale.edu/book/9780300275315/our-dollar-your-problem/', linkLabel: 'Find the book' },
           { label: 'Market Power and Redeemable Loyalty Token Design', sub: 'He, Rogoff & You, NBER Working Paper 33201, Nov 2024 (revised Oct 2025)', url: 'https://www.nber.org/papers/w33201' },
           { label: 'Global Spillovers from Fed Hikes and a Strong Dollar: The Risk Channel', sub: 'Cristi, Kalemli-Özcan, Sans & Unsal, American Economic Association Papers and Proceedings, Vol. 114, May 2024, p.157-62', url: 'https://doi.org/10.1257/pandp.20241070' },
@@ -574,9 +610,11 @@ document.addEventListener('DOMContentLoaded', function () {
         desc: 'Global trade and capital flows in an era of geoeconomic fragmentation.',
         image: 'images/topics/trade-finance.webp',
         papers: [
+          { label: 'Financial Repression in the XXIst Century', sub: 'Reis, Mundell-Fleming Lecture at the IMF XXVIth Jacques Polak Annual Research Conference, IMF Economic Review, forthcoming, 2026', links: [ { label: 'Read the paper', url: 'https://personal.lse.ac.uk/reisr/papers/26-mundellfleming.pdf' }, { label: 'Published version', url: 'https://doi.org/10.1057/s41308-026-00320-6' }, { label: 'Slides', url: 'https://personal.lse.ac.uk/reisr/papers/26-mundellfleming-slides.pdf' }, { label: 'Video of presentation', url: 'https://www.youtube.com/live/iS7o46jWdaw' } ] },
           { label: 'The Remains of the Trade: The U.S.–China Trade War and Its Aftermath', sub: 'Antràs, Kulesza & Presbitero, September 2026', url: 'https://pantras-hash.github.io/remains_of_the_trade/paper/resettling_trade.pdf', dataUrl: 'https://pantras-hash.github.io/remains_of_the_trade/' },
           { label: 'Sanctions and the Exchange Rate', sub: 'Itskhoki & Mukhin, Review of Economic Studies, July 2026, 93(4): 2680–2714', url: 'https://itskhoki.com/papers/sanctionsER.pdf' },
           { label: 'Optimal Exchange Rate Policy', sub: 'Itskhoki & Mukhin, July 2026; also NBER Working Paper No. 31933, Dec 2023', url: 'https://itskhoki.com/papers/ERpolicy.pdf' },
+          { label: 'Estimating the Rise in Expected Inflation from Higher Energy Prices', sub: 'Patzelt & Reis, CEPR Discussion Paper 18907, June 2026', links: [ { label: 'Read the paper', url: 'https://personal.lse.ac.uk/reisr/papers/99-oilanchoring.pdf' }, { label: 'Working paper version', url: 'https://ideas.repec.org/p/cfm/wpaper/2411.html' }, { label: 'Slides', url: 'https://personal.lse.ac.uk/reisr/papers/99-oilanchoring-slides.pdf' }, { label: 'Video of presentation', url: 'https://youtu.be/8jYQaI7j6rI?si=xfpyU2ukvcfGtccx&t=1393' } ] },
           { label: 'Global Networks, Monetary Policy and Trade', sub: 'Kalemli-Özcan, Soylu & Yıldırım, May 2026', url: 'https://sebnemkalemliozcan.com/assets/workingpapers/GlobalNetwork_Monetary_Policy_and_Trade_latest.pdf' },
           { label: 'The Incidence of Tariffs: Rates and Reality', sub: 'Gopinath & Neiman, Journal of Economic Perspectives, May 2026, Vol. 40, No. 3, pp. 123-144', url: 'https://brentneiman.com/research/GN2.pdf' },
           { label: 'Global Imbalances: A Progress Report', sub: 'Itskhoki & Mukhin, in Paris Report 4: The New Global Imbalances, CEPR Press, Ch. 6, April 2026', url: 'https://cepr.org/chapters/global-imbalances-progress-report' },
@@ -592,6 +630,7 @@ document.addEventListener('DOMContentLoaded', function () {
           { label: 'Upgrading the Global Financial Safety Net: Implications of a Synthetic Reserve Deposit', sub: "Dell'Ariccia, Farahmand, Gourinchas, Mak, Peralta-Alva & Roldán, IMF Working Paper 135, 2026", url: 'https://doi.org/10.5089/9798229051378.001' },
           { label: 'Stock Market Wealth and Entrepreneurship', sub: 'Chodorow-Reich, Nenov, Santos & Simsek, 2026', url: 'https://chodorowreich.scholars.harvard.edu/sites/g/files/omnuum7686/files/2026-04/StockMarketEntrepreneurship_2.pdf' },
           { label: 'Central Banks As Dollar Lenders of Last Resort: Implications for Regulation and Reserve Holdings', sub: 'Das, Gopinath, Hall, Kim & Stein, American Economic Journal: Macroeconomics, 18(3): 1–41, 2026', url: 'https://stein.scholars.harvard.edu/publication/central-banks-dollar-lenders-last-resort-implications-regulation-and-reserve-holdings' },
+          { label: 'Why Did Inflation Rise and Fall in 2021-24? Channels and Evidence from Expectations', sub: 'Reis, Annual Review of Economics, 18, pp. 473–503, 2026', links: [ { label: 'Read the paper', url: 'https://personal.lse.ac.uk/reisr/papers/26-postmortem.pdf' }, { label: 'Published version', url: 'https://doi.org/10.1146/annurev-economics-051624-072332' }, { label: 'Replication code', url: 'https://personal.lse.ac.uk/reisr/papers/26-postmortem-code.zip' } ] },
           { label: 'How Good is International Risk Sharing?', sub: 'Aguiar, Itskhoki & Mukhin, December 2025', url: 'https://www.markaguiar.com/files/IRS_draft.pdf' },
           { label: 'The Macroeconomics of Tariff Shocks', sub: 'Straub, Auclert & Rognlie, December 2025', url: 'https://shade-econ.github.io/tariff_shocks.pdf?v=1' },
           { label: 'The Global (Mis)Allocation of Capital', sub: 'Bertaut, Curcuru, Faia & Gourinchas, December 2025', url: 'https://berkeley.box.com/s/dlz175qp96q70eooyeyaoxi5lvqvw75l' },
@@ -700,6 +739,7 @@ document.addEventListener('DOMContentLoaded', function () {
           { label: 'Tax Policy and Investment in a Global Economy', sub: 'Chodorow-Reich, Smith, Zidar & Zwick, American Economic Review, forthcoming', url: 'https://chodorowreich.scholars.harvard.edu/sites/g/files/omnuum7686/files/2026-07/tcja_0.pdf' },
           { label: 'Monetary Policy Without Commitment', sub: 'Afrouzi, Halac, Rogoff & Yared, American Economic Review, 116(7), July 2026, pp. 2422-2425', url: 'https://www.aeaweb.org/articles?id=10.1257/aer.20241925' },
           { label: 'Steering Structural Change: Rethinking Government Policy to Support Fundamental Economic Transformations', sub: 'Gourinchas, Obstfeld & Topalova (eds.), MIT Press, May 2026', url: 'https://mitpress.mit.edu/9780262051910/steering-structural-change/', linkLabel: 'Find the book' },
+          { label: 'Why Do Firms Prefer the US to the EU?', sub: 'Reichardt & Reis, May 2026', links: [ { label: 'Read the paper', url: 'https://personal.lse.ac.uk/reisr/papers/99-firmsuseu.pdf' }, { label: 'Slides', url: 'https://personal.lse.ac.uk/reisr/papers/99-firmsuseu-slides.pdf' }, { label: 'Video of presentation', url: 'https://www.youtube.com/live/QcDkiTVmqbs?si=XJeNPDaQR7bOXupC&t=5139' } ] },
           { label: 'Housing Policy, Inflation, and Monetary Policy: An Unorthodox View', sub: 'Chodorow-Reich & Mehrotra, Brookings, February 2026', url: 'https://www.brookings.edu/wp-content/uploads/2026/02/20260206_ES_SupplySideInflationPapers_ChodorowReichMehrotra.pdf' },
           { label: 'Disaggregated Economic Accounts', sub: 'Straub, Andersen, Huber, Johannesen & Vestergaard, Quarterly Journal of Economics (forthcoming), December 2025', url: 'https://www.disaggregatedaccounts.com/assets/paper/DEA.pdf' },
           { label: 'Monetary Policy and the Short-Rate Disconnect in Emerging Economies', sub: 'De Leo, Gopinath & Kalemli-Özcan, August 2025', url: 'https://sebnemkalemliozcan.com/assets/workingpapers/DGK_2025-08-20.pdf' },
@@ -744,7 +784,7 @@ document.addEventListener('DOMContentLoaded', function () {
     // surname alone, so "Kenneth Rogoff" doesn't get double-wrapped).
     function boldNames(text) {
       if (!text) return text;
-      return text.replace(/Gita Gopinath|Oleg Itskhoki|Kenneth Rogoff|Pol Antràs|Pierre-Olivier Gourinchas|Şebnem Kalemli-Özcan|Brent Neiman|Anton Korinek|Mark Aguiar|Ludwig Straub|Gabriel Chodorow-Reich|Marc Melitz|Jeremy C\. Stein|Jeremy Stein|Ricardo Reis|(?<![A-Za-z])Reis(?![A-Za-z])|Ina Simonovska|Simonovska|Wenxin Du|(?<![A-Za-z])Stein(?![A-Za-z])|Gopinath|Itskhoki|Rogoff|Antràs|Gourinchas|Kalemli-Özcan|Kalemli-Ozcan|Neiman|Korinek|Aguiar|Straub|Chodorow-Reich|Melitz|Wenxin Du/g, function (m) {
+      return text.replace(/Gita Gopinath|Oleg Itskhoki|Kenneth Rogoff|Pol Antràs|Pierre-Olivier Gourinchas|Şebnem Kalemli-Özcan|Brent Neiman|Anton Korinek|Mark Aguiar|Ludwig Straub|Gabriel Chodorow-Reich|Marc Melitz|Jeremy C\. Stein|Jeremy Stein|Ricardo Reis|(?<![A-Za-z])Reis(?![A-Za-z])|Ina Simonovska|Simonovska|Jason Furman|Furman|Atif Mian|(?<![A-Za-z])Mian(?![A-Za-z])|Wenxin Du|(?<![A-Za-z])Stein(?![A-Za-z])|Gopinath|Itskhoki|Rogoff|Antràs|Gourinchas|Kalemli-Özcan|Kalemli-Ozcan|Neiman|Korinek|Aguiar|Straub|Chodorow-Reich|Melitz|Wenxin Du/g, function (m) {
         return '<strong>' + m + '</strong>';
       });
     }
@@ -989,6 +1029,7 @@ document.addEventListener('DOMContentLoaded', function () {
   var projectDotEls = projectHeroSection ? Array.prototype.slice.call(projectHeroSection.querySelectorAll('.research-hero-dot')) : [];
   if (projectGrid && projectDotEls.length) {
     var projects = [
+      { title: 'Inaugural Conference on AI and the Global Economy', subtitle: '', href: 'ai-global-economy-conference.html', img: 'images/conference-ai-global-economy.jpg', alt: 'Group photo of participants at the Global Economics Lab’s inaugural conference on AI and the Global Economy', objectPosition: 'center 35%' },
       { title: 'How to Address Global Imbalances?', subtitle: 'The G7 economists’ report proposed solutions that were core to the discussions of the G7 French Presidency in 2026.', href: 'g7-global-imbalances.html', img: 'images/global-network-g7.jpg', alt: 'Illustration of a connected global network over Earth' },
       { title: 'Economic Scenarios for Transformative AI', subtitle: '', href: 'public-finance-age-of-ai.html', img: 'images/topics/ai3.jpg', alt: 'Abstract illustration of an AI circuit brain', objectPosition: 'center 22%' },
       { title: 'Stablecoins and Anonymous Money', subtitle: '', href: 'stablecoins-anonymous-money.html', img: 'images/stablecoins-accent.jpg', alt: 'Abstract illustration representing stablecoins and digital currency' },
