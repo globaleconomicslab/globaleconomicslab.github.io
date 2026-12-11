@@ -192,10 +192,10 @@ document.addEventListener('DOMContentLoaded', function () {
     var bios = {
       gita: {
         name: 'Gita Gopinath',
-        role: 'Director; Gregory and Ania Coffey Professor of Economics in the Department of Economics at Harvard University, and Professor of Public Policy at Harvard Kennedy School',
+        role: 'Director; Coffey Professor of Economics in the Department of Economics at Harvard University, and Professor of Public Policy at Harvard Kennedy School',
         photo: 'images/gita-gopinath.jpg',
         email: 'gopinath@fas.harvard.edu',
-        bio: 'Gita Gopinath is the Gregory and Ania Coffey Professor of Economics in the Department of Economics at Harvard University, and Professor of Public Policy at Harvard Kennedy School. She is the Founding Director of the Global Economics Lab. Her research focuses on International Finance and Macroeconomics where she is a leading voice on dollar dominance, exchange rates, trade and investment, international financial crises, digital currencies, monetary policy and debt. Previously, she was the First Deputy Managing Director (FDMD) of the International Monetary Fund (IMF) from January 2022–August 2025 and prior to that she was the Chief Economist of the IMF from January 2019-January 2022.',
+        bio: 'Gita Gopinath is the Coffey Professor of Economics in the Department of Economics at Harvard University, and Professor of Public Policy at Harvard Kennedy School. She is the Founding Director of the Global Economics Lab. Her research focuses on International Finance and Macroeconomics where she is a leading voice on dollar dominance, exchange rates, trade and investment, international financial crises, digital currencies, monetary policy and debt. Previously, she was the First Deputy Managing Director (FDMD) of the International Monetary Fund (IMF) from January 2022–August 2025 and prior to that she was the Chief Economist of the IMF from January 2019-January 2022.',
         links: [
           { label: 'Personal website', url: 'https://gitagopinath.github.io/index.html' },
           { label: 'Full biography', url: 'https://gitagopinath.github.io/bio.html' },
